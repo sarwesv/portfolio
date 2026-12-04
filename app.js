@@ -144,7 +144,13 @@ function initProfileData() {
   // Render Stats
   const statsContainer = document.getElementById('hero-stats-container');
   if (statsContainer && p.stats) {
-    statsContainer.innerHTML = p.stats.map(s => `
+    // Counts with an `auto` key are computed from the project list so they never go stale.
+    const projects = PORTFOLIO_DATA.projects;
+    const autoValues = {
+      projects: projects.length,
+      deployments: projects.filter(proj => proj.demoUrl).length
+    };
+    statsContainer.innerHTML = p.stats.map(s => ({ ...s, value: s.auto in autoValues ? autoValues[s.auto] : s.value })).map(s => `
       <div class="stat-item">
         <span class="stat-number">${s.value}</span>
         <span class="stat-label">${s.label}</span>

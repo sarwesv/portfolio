@@ -13,8 +13,8 @@ const PORTFOLIO_DATA = {
     githubPagesRoot: "https://sarwesv.github.io",
     email: "mogalt@gmail.com",
     stats: [
-      { label: "Public Repositories", value: "7" },
-      { label: "Active Deployments", value: "7" },
+      { label: "Total Projects", auto: "projects" },
+      { label: "Live on GitHub Pages", auto: "deployments" },
       { label: "Primary Language", value: "JavaScript" },
       { label: "GitHub Pages", value: "Live" }
     ]
@@ -217,6 +217,8 @@ const PORTFOLIO_DATA = {
         { name: "HTML5 & Semantic Markup", level: 98 },
         { name: "CSS3 / Glassmorphic UI", level: 92 },
         { name: "Web Audio & Canvas 2D", level: 85 },
+        { name: "3D Graphics (three.js / WebGL)", level: 85 },
+        { name: "TypeScript", level: 80 },
         { name: "Responsive Web Design", level: 95 }
       ]
     },
@@ -237,7 +239,7 @@ const PORTFOLIO_DATA = {
       year: "2026",
       title: "Active Developer & Open Source Creator",
       company: "GitHub (sarwesv)",
-      description: "Published web applications, developer tools, and interactive games hosted on GitHub Pages."
+      description: "Published web applications, developer tools, 3D games, an AR star map and an iOS app, with the web projects hosted on GitHub Pages."
     }
   ]
 };
