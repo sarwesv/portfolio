@@ -215,7 +215,7 @@ const PORTFOLIO_DATA = {
       items: [
         { name: "JavaScript (ES6+)", level: 95 },
         { name: "HTML5 & Semantic Markup", level: 98 },
-        { name: "CSS3 / Glassmorphic UI", level: 92 },
+        { name: "CSS3 / UI Design", level: 92 },
         { name: "Web Audio & Canvas 2D", level: 85 },
         { name: "3D Graphics (three.js / WebGL)", level: 85 },
         { name: "TypeScript", level: 80 },
