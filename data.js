@@ -158,6 +158,54 @@ const PORTFOLIO_DATA = {
         "Realistic fish swimming physics and particle effects",
         "Interactive feeding mechanics"
       ]
+    },
+    {
+      id: "sky",
+      title: "Sky Star Map",
+      category: "web",
+      featured: true,
+      badge: "AR Web App",
+      tagline: "Offline-first AR star map: hold your phone up and see the stars, planets and constellations.",
+      description: "A phone star map that uses motion sensors and the camera to label stars, constellations, planets and the Moon exactly where they are in the sky.",
+      longDescription: "Point your phone at the sky and Sky shows what's there. It aims with the phone's gyroscope, accelerometer and compass (corrected to true north), can overlay the live camera view, draws illustrated constellation figures, and works with no signal after the first visit because every position is computed on the device.",
+      repoUrl: "https://github.com/sarwesv/sky",
+      demoUrl: "https://sarwesv.github.io/sky/",
+      tags: ["TypeScript", "three.js", "Vite", "PWA", "Astronomy"],
+      metrics: [
+        { label: "Renderer", value: "three.js" },
+        { label: "Offline", value: "PWA" },
+        { label: "Deploy", value: "GitHub Pages" }
+      ],
+      features: [
+        "Motion-sensor aiming with true-north compass correction",
+        "Camera passthrough with the sky overlay on the live view",
+        "Illustrated constellation figures aligned to the real stars",
+        "Tap to identify, search, time-travel slider and red night mode"
+      ]
+    },
+    {
+      id: "dirtbike",
+      title: "Ridgeline Moto",
+      category: "web",
+      featured: true,
+      badge: "3D Game",
+      tagline: "Open-world 3D dirt bike game with endless terrain, tricks, races and sixteen bikes.",
+      description: "Ride across endless procedurally generated terrain, launch off ramps, land flips and 360s, and race against your own ghost.",
+      longDescription: "An open-world dirt bike game built with three.js and no build step. Twelve maps from forests to deserts to frozen tundra, sixteen bikes (including electrics), races with medals and ghosts, coins and unlocks, a day-night cycle and rain or snow weather.",
+      repoUrl: "https://github.com/sarwesv/DirtBike",
+      demoUrl: "https://sarwesv.github.io/DirtBike/",
+      tags: ["JavaScript", "three.js", "WebGL", "Game Dev", "Procedural"],
+      metrics: [
+        { label: "Graphics", value: "WebGL 3D" },
+        { label: "Maps", value: "12" },
+        { label: "Deploy", value: "GitHub Pages" }
+      ],
+      features: [
+        "Procedural terrain and Perlin-noise dirt trails",
+        "Flips, 360s, flags and hidden coin caches",
+        "Timed races with gold, silver and bronze medals and ghost replays",
+        "Time of day and weather: sunset, night, rain and snow"
+      ]
     }
   ],
 
