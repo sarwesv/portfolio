@@ -143,16 +143,15 @@ const PORTFOLIO_DATA = {
       title: "Fish Simulator",
       category: "web",
       featured: false,
-      badge: "Simulation",
+      badge: "iOS App",
       tagline: "Interactive underwater fish aquarium simulation with realistic swimming physics.",
-      description: "A calming web aquarium simulation featuring interactive fish behaviors, food feeding, and underwater ambient effects.",
+      description: "A calming iOS aquarium simulation featuring interactive fish behaviors, food feeding, and underwater ambient effects.",
       longDescription: "Watch and interact with colorful virtual fish in an animated underwater environment with food physics and particle systems.",
       repoUrl: "https://github.com/sarwesv/fishsim",
-      demoUrl: "https://sarwesv.github.io/fishsim/",
-      tags: ["JavaScript", "HTML5 Canvas", "Physics", "Simulation"],
+      tags: ["iOS", "Physics", "Simulation"],
       metrics: [
-        { label: "Graphics", value: "Canvas 2D" },
-        { label: "Deploy", value: "GitHub Pages" }
+        { label: "Platform", value: "iOS" },
+        { label: "Runs", value: "Locally" }
       ],
       features: [
         "Realistic fish swimming physics and particle effects",
