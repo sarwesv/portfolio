@@ -2,7 +2,6 @@ const PORTFOLIO_DATA = {
   profile: {
     name: "sarwesv",
     handle: "sarwesv",
-    pronouns: "he/him",
     title: "Web Developer & Coder",
     tagline: "Just a 9-year-old who loves computers and coding.",
     bio: "Just a 9-year-old who loves computers and coding.",
