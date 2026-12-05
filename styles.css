@@ -1579,7 +1579,7 @@ section.section[style] { background: var(--bg-primary) !important; border-top-co
 
 /* Minimal theme: details */
 .btn-sm { white-space: nowrap; }
-.project-actions { gap: 0.5rem; }
+.project-actions { gap: 0.5rem; flex-wrap: wrap; }
 .contact-link-item { background: transparent; border-color: transparent; }
 .contact-link-item:hover { background: var(--bg-primary); border-color: var(--border-glass); }
 .modal-metrics-grid { background: var(--surface-soft); border: none; }

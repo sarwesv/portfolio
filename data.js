@@ -14,7 +14,7 @@ const PORTFOLIO_DATA = {
     email: "mogalt@gmail.com",
     stats: [
       { label: "Total Projects", auto: "projects" },
-      { label: "Live on GitHub Pages", auto: "deployments" },
+      { label: "Live on the Web", auto: "deployments" },
       { label: "Primary Language", value: "JavaScript" },
       { label: "GitHub Pages", value: "Live" }
     ]
@@ -43,7 +43,7 @@ const PORTFOLIO_DATA = {
       metrics: [
         { label: "Storage", value: "LocalStorage" },
         { label: "Privacy", value: "Enabled" },
-        { label: "Deploy", value: "GitHub Pages" }
+        { label: "On the Web", value: "Live" }
       ],
       features: [
         "Interactive savings goal progress tracking with visual progress bars",
@@ -66,7 +66,7 @@ const PORTFOLIO_DATA = {
       metrics: [
         { label: "Scroll Engine", value: "60 FPS" },
         { label: "Interface", value: "Clean UI" },
-        { label: "Deploy", value: "GitHub Pages" }
+        { label: "On the Web", value: "Live" }
       ],
       features: [
         "Adjustable scrolling speed and font sizing controls",
@@ -89,7 +89,7 @@ const PORTFOLIO_DATA = {
       tags: ["JavaScript", "HTML5", "CSS3", "Trivia", "Quiz"],
       metrics: [
         { label: "Interface", value: "Responsive" },
-        { label: "Deploy", value: "GitHub Pages" }
+        { label: "On the Web", value: "Live" }
       ],
       features: [
         "Interactive answer cards with smooth feedback animations",
@@ -110,7 +110,7 @@ const PORTFOLIO_DATA = {
       tags: ["JavaScript", "CSS Animations", "Game", "Mobile Touch"],
       metrics: [
         { label: "Animation", value: "60 FPS" },
-        { label: "Deploy", value: "GitHub Pages" }
+        { label: "On the Web", value: "Live" }
       ],
       features: [
         "Smooth tile sliding and merging visual transitions",
@@ -131,7 +131,7 @@ const PORTFOLIO_DATA = {
       tags: ["JavaScript", "HTML5 Canvas", "Game Dev", "Retro"],
       metrics: [
         { label: "Renderer", value: "2D Canvas" },
-        { label: "Deploy", value: "GitHub Pages" }
+        { label: "On the Web", value: "Live" }
       ],
       features: [
         "HTML5 2D Canvas rendering loop",
@@ -173,7 +173,7 @@ const PORTFOLIO_DATA = {
       metrics: [
         { label: "Renderer", value: "three.js" },
         { label: "Offline", value: "PWA" },
-        { label: "Deploy", value: "GitHub Pages" }
+        { label: "On the Web", value: "Live" }
       ],
       features: [
         "Motion-sensor aiming with true-north compass correction",
@@ -197,7 +197,7 @@ const PORTFOLIO_DATA = {
       metrics: [
         { label: "Graphics", value: "WebGL 3D" },
         { label: "Maps", value: "12" },
-        { label: "Deploy", value: "GitHub Pages" }
+        { label: "On the Web", value: "Live" }
       ],
       features: [
         "Procedural terrain and Perlin-noise dirt trails",
