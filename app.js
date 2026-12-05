@@ -535,9 +535,6 @@ function initContactForm() {
   const form = document.getElementById('contact-form');
   const emailInput = document.getElementById('form-email');
   const msgEl = document.getElementById('email-validation-msg');
-  const emailVal = document.getElementById('contact-email-text');
-  const targetEmail = PORTFOLIO_DATA.profile.email;
-  if (emailVal) emailVal.textContent = targetEmail;
 
   if (emailInput && msgEl) {
     emailInput.addEventListener('input', () => {
@@ -632,14 +629,6 @@ function initContactForm() {
   }
 }
 
-window.copyEmailToClipboard = function() {
-  const email = PORTFOLIO_DATA.profile.email;
-  navigator.clipboard.writeText(email).then(() => {
-    showToast('Email address copied to clipboard!', 'success');
-  }).catch(() => {
-    showToast(`Email: ${email}`, 'info');
-  });
-};
 
 function showToast(message, type = 'success') {
   const toast = document.getElementById('toast-notification');
@@ -826,7 +815,7 @@ async function subscribeToNewsletter(email, displayName = 'Subscriber', authType
     }
   }
 
-  // 4. Send Instant Email Notification to sarwesv (mogalt@gmail.com) via FormSubmit
+  // 4. Send Instant Email Notification to sarwesv via FormSubmit
   try {
     await fetch('https://formsubmit.co/ajax/507bf8be6742e3efa2cab599ff6cb6fc', {
       method: 'POST',

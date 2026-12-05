@@ -10,7 +10,6 @@ const PORTFOLIO_DATA = {
     status: "Active GitHub Developer",
     githubProfile: "https://github.com/sarwesv",
     githubPagesRoot: "https://sarwesv.github.io",
-    email: "mogalt@gmail.com",
     stats: [
       { label: "Total Projects", auto: "projects" },
       { label: "Live on the Web", auto: "deployments" },
